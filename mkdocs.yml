@@ -1,5 +1,6 @@
 site_name: Turtle Quant 1
 site_description: All hail the turt.
+site_url: https://turtle-quant-1.jyjwong.com/
 repo_name: jyjulianwong/Turtle-Quant-1
 repo_url: https://github.com/jyjulianwong/Turtle-Quant-1
 
@@ -45,6 +46,14 @@ extra_css:
 
 plugins:
   - search
+  - llmstxt:
+      full_output: llms-full.txt
+      markdown_description: |
+        Algorithmic equity trading assistant with modular technical-indicator strategies, parallel backtesting and one-click cloud deployment (Docker, Google Cloud Run Jobs, Terraform, GitHub Actions).
+      sections:
+        Docs:
+          - index.md: Overview, features and development setup
+          - optimization-v1.2.0.md: Strategy optimization write-up for v1.2.0
   - gen-files:
       scripts:
         - scripts/gen_ref_pages.py
